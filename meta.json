@@ -1,0 +1,444 @@
+{
+ "id": "w117",
+ "repo": "sekidobonkokinshu",
+ "repository": "https://github.com/boku-kai/sekidobonkokinshu",
+ "title": "関戸本古今集",
+ "writer": "伝藤原行成",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:SEKIDO_KOKINSYU_vol4_Autumn1.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/a/ae/SEKIDO_KOKINSYU_vol4_Autumn1.JPG",
+   "width": 1104,
+   "height": 715,
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "credit": "SHO-GEI, VOL.4, 1934, HEIBONSHA,Tokyo",
+   "description": "A part of Kokin Waka Shu (An Imperial Poetry Anthology) known as \"Sekido hon\",ink on dyed paper, A part of volume 4th. 11th century, Japan, Store in SEKIDO Family, Nagoya,Japan.",
+   "date": "1934"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Four_Poems_from_the_Sekido_Version_of_the_Collection_of_Poems_Ancient_and_Modern_(Sekido-bon_Kokin_wakash%C5%AB)_MET_LC-2020_88_sr1-015.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Four_Poems_from_the_Sekido_Version_of_the_Collection_of_Poems_Ancient_and_Modern_%28Sekido-bon_Kokin_wakash%C5%AB%29_MET_LC-2020_88_sr1-015.jpg",
+   "width": 3985,
+   "height": 2592,
+   "license": "CC0",
+   "artist": "Creator:Traditionally attributed to Fujiwara no Yukinari 藤原行成",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "",
+   "date": "mid- to late 11th century"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Page_from_the_Sekido-bon_Version_of_the_%E2%80%9CCollection_of_Poems_Ancient_and_Modern%E2%80%9D_(Sekido-bon_Kokinsh%C5%AB_MET_LC-TR_123_1_2020_sr1-006.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Page_from_the_Sekido-bon_Version_of_the_%E2%80%9CCollection_of_Poems_Ancient_and_Modern%E2%80%9D_%28Sekido-bon_Kokinsh%C5%AB_MET_LC-TR_123_1_2020_sr1-006.jpg",
+   "width": 2667,
+   "height": 4000,
+   "license": "CC0",
+   "artist": "Creator:Traditionally attributed to Fujiwara no Yukinari 藤原行成",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "",
+   "date": "mid- to late 11th century"
+  }
+ ],
+ "books": [
+  {
+   "dir": "ndl/1105370",
+   "title": "古今和歌集抄 : 関戸本",
+   "year": 1938,
+   "source": "https://dl.ndl.go.jp/pid/1105370",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1105370/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1105370/images/003.jpg",
+     "thumb": "ndl/1105370/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000003",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      352,
+      424,
+      1248,
+      1968
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/004.jpg",
+     "thumb": "ndl/1105370/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000004",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      352,
+      424,
+      1240,
+      1960
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/005.jpg",
+     "thumb": "ndl/1105370/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000005",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      384,
+      440,
+      1176,
+      1944
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/006.jpg",
+     "thumb": "ndl/1105370/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000006",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      376,
+      424,
+      1224,
+      1952
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/007.jpg",
+     "thumb": "ndl/1105370/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000007",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      352,
+      440,
+      1232,
+      1944
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/008.jpg",
+     "thumb": "ndl/1105370/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000008",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      344,
+      424,
+      1224,
+      1944
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/009.jpg",
+     "thumb": "ndl/1105370/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000009",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      400,
+      432,
+      1144,
+      1952
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/010.jpg",
+     "thumb": "ndl/1105370/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000010",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      352,
+      432,
+      1240,
+      1944
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/011.jpg",
+     "thumb": "ndl/1105370/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000011",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      376,
+      424,
+      1208,
+      1968
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/012.jpg",
+     "thumb": "ndl/1105370/thumbs/012.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000012",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      352,
+      424,
+      1240,
+      1960
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/013.jpg",
+     "thumb": "ndl/1105370/thumbs/013.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000013",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      352,
+      440,
+      1240,
+      1936
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/014.jpg",
+     "thumb": "ndl/1105370/thumbs/014.jpg",
+     "frame": 14,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000014",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      360,
+      432,
+      1240,
+      1948
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/015.jpg",
+     "thumb": "ndl/1105370/thumbs/015.jpg",
+     "frame": 15,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000015",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      376,
+      448,
+      1168,
+      1920
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/016.jpg",
+     "thumb": "ndl/1105370/thumbs/016.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000016",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      344,
+      440,
+      1256,
+      1928
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/017.jpg",
+     "thumb": "ndl/1105370/thumbs/017.jpg",
+     "frame": 17,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000017",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      352,
+      424,
+      1248,
+      1944
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/018.jpg",
+     "thumb": "ndl/1105370/thumbs/018.jpg",
+     "frame": 18,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000018",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      408,
+      416,
+      1192,
+      1944
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/019.jpg",
+     "thumb": "ndl/1105370/thumbs/019.jpg",
+     "frame": 19,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000019",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      368,
+      432,
+      1232,
+      1936
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/020.jpg",
+     "thumb": "ndl/1105370/thumbs/020.jpg",
+     "frame": 20,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000020",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      360,
+      416,
+      1232,
+      1952
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/021.jpg",
+     "thumb": "ndl/1105370/thumbs/021.jpg",
+     "frame": 21,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000021",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      376,
+      432,
+      1208,
+      1944
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/022.jpg",
+     "thumb": "ndl/1105370/thumbs/022.jpg",
+     "frame": 22,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000022",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      368,
+      408,
+      1232,
+      1952
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/023.jpg",
+     "thumb": "ndl/1105370/thumbs/023.jpg",
+     "frame": 23,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000023",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      384,
+      424,
+      1208,
+      1944
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/024.jpg",
+     "thumb": "ndl/1105370/thumbs/024.jpg",
+     "frame": 24,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000024",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      376,
+      416,
+      1240,
+      1944
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/025.jpg",
+     "thumb": "ndl/1105370/thumbs/025.jpg",
+     "frame": 25,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000025",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      384,
+      424,
+      1208,
+      1944
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/026.jpg",
+     "thumb": "ndl/1105370/thumbs/026.jpg",
+     "frame": 26,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000026",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      384,
+      416,
+      1224,
+      1944
+     ]
+    },
+    {
+     "file": "ndl/1105370/images/027.jpg",
+     "thumb": "ndl/1105370/thumbs/027.jpg",
+     "frame": 27,
+     "original": "https://dl.ndl.go.jp/api/iiif/1105370/R0000027",
+     "width": 1933,
+     "height": 2753,
+     "rect": [
+      360,
+      424,
+      1224,
+      1936
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1141978",
+   "title": "友鏡",
+   "year": 1941,
+   "source": "https://dl.ndl.go.jp/pid/1141978",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1141978/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1141978/images/011.jpg",
+     "thumb": "ndl/1141978/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/1141978/R0000011",
+     "width": 3566,
+     "height": 2768,
+     "rect": [
+      704,
+      491,
+      832,
+      1963
+     ]
+    }
+   ]
+  }
+ ]
+}
